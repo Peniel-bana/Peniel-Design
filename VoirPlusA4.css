@@ -1,0 +1,46 @@
+
+*{
+    margin: 0;
+}
+header{
+    background-color: black;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+h2{
+    text-align: center;
+    padding-top: 30px;
+}
+.tete{
+  text-align: center;
+}
+.image{
+    display: block;
+    margin: auto;
+    padding-bottom: 10px;
+    width: 300px;
+  
+}
+
+ button{
+    float: left;
+    cursor: pointer;
+    border-radius: 25%;
+    
+    
+    
+    
+ }
+ button:hover{
+    background-color: rgb(225, 22, 22);
+    transition: 0.1s;
+ }
+.btnR{
+    width: 80px;
+    position: fixed;
+}

@@ -1,0 +1,39 @@
+
+*{
+    margin: 0;
+}
+header{
+    background-color: black;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+.tete{
+  text-align: center;
+}
+.image{
+    display: block;
+    margin: auto;
+    padding-top: 10px;
+   
+    
+}
+h2{
+    
+    text-align: center;
+    padding: 10px;
+}
+.image{
+   width: 290px;
+   display: block;
+   margin: auto;
+   box-shadow: 0 1em 1em black;
+}
+button{
+    display: block;
+    margin: auto;
+}
